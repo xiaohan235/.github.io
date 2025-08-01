@@ -1,0 +1,48 @@
+<！doctype 超文本标记语言>
+<超文本标记语言 朗="zh-CN">
+<头>
+    <元 字符集="UTF-8">
+    <元 姓名="视口" 内容="width=设备宽度，初始比例=1.0，最大比例=1.0，用户可缩放=否">
+    <标题>正在访问</标题>
+    <风格>
+身体, 超文本标记语言 {
+边缘: 0;
+填充: 0;
+高度: 100%;
+溢出: 隐藏的;
+        }
+iframe{
+宽度: 100%;
+高度: 100%;
+边境: 没有一个;
+        }
+    </风格>
+</头>
+<身体>
+    <iframe 身份标识="embeddedPage" src=""></iframe>
+
+    <脚本>
+//获取URL中的hd参数
+功能getQueryParam(param){
+常量urlParams=新的URLSearchParams(窗户.位置.搜索)；
+返回urlParams。得到(param)；
+        }
+
+//解码Base64编码的URL
+功能decodeBase64Url(encodedUrl){
+返回decodeURIComponent(atob(encodedUrl)。分离(").地图(功能(c){
+返回“%”+(“00”+c.CharCodeAt(0)。toString(16))。片(-2)；
+}).参加(''));
+        }
+
+//获取并解码小寒参数
+constencodedUrl=getQueryParam(“小寒”)；
+如果(encodedUrl){
+Const decodedUrl=decodebase64Url(encodedUrl)；
+文件.getElementById('嵌入式页面').src=decodedUrl；
+} 其他 {
+文件.身体.innerHTML='<p>错误.请联系小涵@xiaohan7723</p>';
+        }
+    </脚本>
+</身体>
+</超文本标记语言>
